@@ -26,27 +26,34 @@ nonisolated enum ControlCenterAllowlist {
         do {
             entries = try readTrackedArray(domainPath: domainPath)
         } catch MenuReadError.unavailable {
-            return .failed("Could not read Control Center preferences. Check Disbar’s access to its settings files.")
+            return .failed(String(localized: "Could not read Control Center preferences. Check Disbar’s access to its settings files.",
+                                  comment: "Menu bar error in the main window"))
         } catch {
-            return .unsupported("Could not parse trackedApplications.")
+            return .unsupported(String(localized: "Could not parse trackedApplications.",
+                                       comment: "Menu bar error in the main window"))
         }
 
         var didChange = false
         for scope in VisibilityScope.allCases {
             let host = scope.host
             guard CFPreferencesSynchronize(targetBundleID as CFString, kCFPreferencesCurrentUser, host) else {
-                return .failed("Could not read AXVisualSupportAgent preferences.")
+                return .failed(String(localized: "Could not read AXVisualSupportAgent preferences.",
+                                      comment: "Menu bar error in the main window"))
             }
             let raw = CFPreferencesCopyValue(statusItemKey as CFString, targetBundleID as CFString,
                                              kCFPreferencesCurrentUser, host)
-            guard raw == nil || raw is Bool else { return .unsupported("Unknown menu visibility value.") }
+            guard raw == nil || raw is Bool else {
+                return .unsupported(String(localized: "Unknown menu visibility value.",
+                                           comment: "Menu bar error in the main window"))
+            }
             if raw as? Bool == false { continue }
             let defaults = UserDefaults.standard
             if defaults.object(forKey: scope.backup) == nil {
                 defaults.set(raw == nil ? "missing" : "1", forKey: scope.backup)
             }
             guard writePreference(false, key: statusItemKey, domain: targetBundleID, host: host) else {
-                return .failed("Could not write AXVisualSupportAgent preferences.")
+                return .failed(String(localized: "Could not write AXVisualSupportAgent preferences.",
+                                      comment: "Menu bar error in the main window"))
             }
             didChange = true
         }
@@ -56,7 +63,8 @@ nonisolated enum ControlCenterAllowlist {
             return didChange ? .applied : .alreadyApplied
         }
         guard updateTrackedEntry(entries, domain: domainPath, target: targetBundleID, allowed: false) else {
-            return .failed("Could not update trackedApplications.")
+            return .failed(String(localized: "Could not update trackedApplications.",
+                                  comment: "Menu bar error in the main window"))
         }
         return .applied
     }
