@@ -1,0 +1,2309 @@
+diff --git a/Info.plist b/Info.plist
+index 1dfbf6a..48b3e9a 100644
+--- a/Info.plist
++++ b/Info.plist
+@@ -7,6 +7,7 @@
+ 	<key>CFBundleLocalizations</key>
+ 	<array>
+ 		<string>en</string>
++		<string>ru</string>
+ 		<string>zh-Hant-TW</string>
+ 	</array>
+ 	<key>CFBundleDisplayName</key>
+diff --git a/Localizable.xcstrings b/Localizable.xcstrings
+index 8156b13..458d41d 100644
+--- a/Localizable.xcstrings
++++ b/Localizable.xcstrings
+@@ -8,6 +8,12 @@
+             "state": "translated",
+             "value": "一般"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Основные"
++          }
+         }
+       }
+     },
+@@ -18,6 +24,12 @@
+             "state": "translated",
+             "value": "登入時開啟"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Открывать при входе"
++          }
+         }
+       }
+     },
+@@ -28,6 +40,12 @@
+             "state": "translated",
+             "value": "請在「登入項目」中允許 Disbar。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Включите Disbar в разделе «Объекты входа»."
++          }
+         }
+       }
+     },
+@@ -38,6 +56,12 @@
+             "state": "translated",
+             "value": "設定檔案存取權限"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Доступ к файлам настроек"
++          }
+         }
+       }
+     },
+@@ -48,6 +72,12 @@
+             "state": "translated",
+             "value": "覆蓋系統與 App 防護"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Обход защиты системы и приложений"
++          }
+         }
+       }
+     },
+@@ -58,6 +88,12 @@
+             "state": "translated",
+             "value": "保護覆寫指示器"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Индикатор обхода защиты"
++          }
+         }
+       }
+     },
+@@ -68,6 +104,12 @@
+             "state": "translated",
+             "value": "顯示對象"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Для каких приложений"
++          }
+         }
+       }
+     },
+@@ -78,6 +120,12 @@
+             "state": "translated",
+             "value": "下方列出的受信任 App 不會顯示指示器。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Для доверенных приложений из списка ниже индикатор скрыт."
++          }
+         }
+       }
+     },
+@@ -88,6 +136,12 @@
+             "state": "translated",
+             "value": "此 macOS 版本不支援。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "В этой версии macOS функция недоступна."
++          }
+         }
+       }
+     },
+@@ -98,6 +152,12 @@
+             "state": "translated",
+             "value": "請允許 Disbar 存取設定檔案，才能變更此設定。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Чтобы изменить этот параметр, разрешите Disbar доступ к файлам настроек."
++          }
+         }
+       }
+     },
+@@ -108,6 +168,12 @@
+             "state": "translated",
+             "value": "隱藏即時動態後，macOS 會改為顯示選單列圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Когда Эфир активности скрыт, macOS показывает значок в строке меню."
++          }
+         }
+       }
+     },
+@@ -118,6 +184,12 @@
+             "state": "translated",
+             "value": "受信任的 App"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Доверенные приложения"
++          }
+         }
+       }
+     },
+@@ -128,6 +200,12 @@
+             "state": "translated",
+             "value": "開啟開關即可將該 App 設為受信任。受信任的 App 不會顯示指示器。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Включите переключатель рядом с приложением, которому доверяете. Для него индикатор будет скрыт."
++          }
+         }
+       }
+     },
+@@ -138,6 +216,12 @@
+             "state": "translated",
+             "value": "自動信任新 App"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Автоматически доверять новым приложениям"
++          }
+         }
+       }
+     },
+@@ -148,6 +232,12 @@
+             "state": "translated",
+             "value": "從清單移除"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Удалить из списка"
++          }
+         }
+       }
+     },
+@@ -158,6 +248,12 @@
+             "state": "translated",
+             "value": "目前正在使用保護覆寫"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Сейчас использует обход защиты"
++          }
+         }
+       }
+     },
+@@ -168,6 +264,12 @@
+             "state": "translated",
+             "value": "上次使用：%@"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Последний раз — %@"
++          }
+         }
+       }
+     },
+@@ -178,6 +280,12 @@
+             "state": "translated",
+             "value": "選單列圖示"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Значок в строке меню"
++          }
+         }
+       }
+     },
+@@ -188,6 +296,12 @@
+             "state": "translated",
+             "value": "即時動態"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Эфир активности"
++          }
+         }
+       }
+     },
+@@ -198,6 +312,12 @@
+             "state": "translated",
+             "value": "無"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Ничего"
++          }
+         }
+       }
+     },
+@@ -208,6 +328,12 @@
+             "state": "translated",
+             "value": "所有 App"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Все приложения"
++          }
+         }
+       }
+     },
+@@ -218,6 +344,12 @@
+             "state": "translated",
+             "value": "未受信任的 App"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Только недоверенные"
++          }
+         }
+       }
+     },
+@@ -228,6 +360,12 @@
+             "state": "translated",
+             "value": "歡迎使用 Disbar"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Добро пожаловать в Disbar"
++          }
+         }
+       }
+     },
+@@ -238,6 +376,12 @@
+             "state": "translated",
+             "value": "選擇顯示方式"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Выберите, что показывать"
++          }
+         }
+       }
+     },
+@@ -248,6 +392,12 @@
+             "state": "translated",
+             "value": "App 取得控制權時，可選擇不顯示任何項目、顯示選單列圖示，或顯示即時動態。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Когда приложение управляет Mac, оставьте значок в строке меню или Эфир активности либо скройте оба индикатора."
++          }
+         }
+       }
+     },
+@@ -258,6 +408,12 @@
+             "state": "translated",
+             "value": "信任常用的 App"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Укажите доверенные приложения"
++          }
+         }
+       }
+     },
+@@ -268,6 +424,12 @@
+             "state": "translated",
+             "value": "只有未受信任的 App 會顯示指示器。重新啟動後仍會保留設定。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Индикатор появится только для остальных приложений. Ваш выбор сохранится после перезагрузки."
++          }
+         }
+       }
+     },
+@@ -278,6 +440,12 @@
+             "state": "translated",
+             "value": "維持 Mac 的安全防護"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Защита Mac остаётся включённой"
++          }
+         }
+       }
+     },
+@@ -288,6 +456,12 @@
+             "state": "translated",
+             "value": "不會停用任何系統防護。關閉 Disbar 後，所有項目都會恢復原狀。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar скрывает только индикаторы. Если выключить Disbar, они появятся снова."
++          }
+         }
+       }
+     },
+@@ -298,6 +472,12 @@
+             "state": "translated",
+             "value": "允許存取"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешите доступ"
++          }
+         }
+       }
+     },
+@@ -308,6 +488,12 @@
+             "state": "translated",
+             "value": "選單列設定"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Настройки строки меню"
++          }
+         }
+       }
+     },
+@@ -318,6 +504,12 @@
+             "state": "translated",
+             "value": "即時動態設定"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Настройки Эфира активности"
++          }
+         }
+       }
+     },
+@@ -328,6 +520,12 @@
+             "state": "translated",
+             "value": "允許⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешить…"
++          }
+         }
+       }
+     },
+@@ -338,6 +536,12 @@
+             "state": "translated",
+             "value": "返回"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Назад"
++          }
+         }
+       }
+     },
+@@ -348,6 +552,12 @@
+             "state": "translated",
+             "value": "繼續"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Продолжить"
++          }
+         }
+       }
+     },
+@@ -358,6 +568,12 @@
+             "state": "translated",
+             "value": "完成"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Готово"
++          }
+         }
+       }
+     },
+@@ -368,6 +584,12 @@
+             "state": "translated",
+             "value": "關閉此視窗後，Disbar 會繼續在背景執行。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "После закрытия окна Disbar продолжит работать в фоновом режиме."
++          }
+         }
+       }
+     },
+@@ -378,6 +600,12 @@
+             "state": "translated",
+             "value": "關閉此視窗會結束 Disbar。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "При закрытии окна Disbar завершит работу."
++          }
+         }
+       }
+     },
+@@ -388,6 +616,12 @@
+             "state": "translated",
+             "value": "Disbar 已啟用"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar включён"
++          }
+         }
+       }
+     },
+@@ -398,6 +632,12 @@
+             "state": "translated",
+             "value": "Disbar 已停用"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar выключен"
++          }
+         }
+       }
+     },
+@@ -408,6 +648,12 @@
+             "state": "translated",
+             "value": "Disbar 需要處理"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Требуется внимание"
++          }
+         }
+       }
+     },
+@@ -418,6 +664,12 @@
+             "state": "translated",
+             "value": "Disbar 需要存取權限"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Приложению Disbar нужен доступ"
++          }
+         }
+       }
+     },
+@@ -428,6 +680,12 @@
+             "state": "translated",
+             "value": "檢查更新⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Проверить наличие обновлений…"
++          }
+         }
+       }
+     },
+@@ -438,6 +696,12 @@
+             "state": "translated",
+             "value": "允許存取⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешить доступ…"
++          }
+         }
+       }
+     },
+@@ -448,6 +712,12 @@
+             "state": "translated",
+             "value": "重試"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Повторить"
++          }
+         }
+       }
+     },
+@@ -458,6 +728,12 @@
+             "state": "translated",
+             "value": "開啟「登入項目」⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Открыть «Объекты входа»…"
++          }
+         }
+       }
+     },
+@@ -468,6 +744,12 @@
+             "state": "translated",
+             "value": "正在套用變更⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Применение изменений…"
++          }
+         }
+       }
+     },
+@@ -478,6 +760,12 @@
+             "state": "translated",
+             "value": "顯示對象："
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Для каких приложений"
++          }
+         }
+       }
+     },
+@@ -488,6 +776,12 @@
+             "state": "translated",
+             "value": "選擇顯示方式"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Выберите, что показывать"
++          }
+         }
+       }
+     },
+@@ -498,6 +792,12 @@
+             "state": "translated",
+             "value": "之後可隨時在 Disbar 視窗中變更。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Настройки можно в любой момент изменить в окне Disbar."
++          }
+         }
+       }
+     },
+@@ -508,6 +808,12 @@
+             "state": "translated",
+             "value": "重新啟動 Mac 後仍會保留此設定。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Выбранные настройки будут действовать и после перезагрузки."
++          }
+         }
+       }
+     },
+@@ -518,6 +824,12 @@
+             "state": "translated",
+             "value": "受信任的 App 不會顯示指示器。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Для доверенных индикатор скрыт."
++          }
+         }
+       }
+     },
+@@ -528,6 +840,12 @@
+             "state": "translated",
+             "value": "App 使用保護覆寫時不顯示任何項目。建議選擇此設定。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "При обходе защиты оба индикатора скрыты. Рекомендуется."
++          }
+         }
+       }
+     },
+@@ -538,6 +856,12 @@
+             "state": "translated",
+             "value": "App 使用保護覆寫後會出現在 Disbar 視窗中。開啟開關即可將該 App 設為受信任。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Когда приложение впервые воспользуется обходом защиты, оно появится в окне Disbar. Включите переключатель рядом с ним, чтобы добавить его в доверенные."
++          }
+         }
+       }
+     },
+@@ -548,6 +872,12 @@
+             "state": "translated",
+             "value": "即時動態維持隱藏，並為所有 App 顯示選單列圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Эфир активности скрыт. Для всех приложений виден значок в строке меню."
++          }
+         }
+       }
+     },
+@@ -558,6 +888,12 @@
+             "state": "translated",
+             "value": "Disbar 保留 macOS 預設的即時動態顯示方式。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "macOS показывает Эфир активности как обычно."
++          }
+         }
+       }
+     },
+@@ -568,6 +904,12 @@
+             "state": "translated",
+             "value": "第 %lld 步，共 3 步"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Шаг %lld из 3"
++          }
+         }
+       }
+     },
+@@ -578,6 +920,12 @@
+             "state": "translated",
+             "value": "正在等待存取權限⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Ожидание доступа…"
++          }
+         }
+       }
+     },
+@@ -588,6 +936,12 @@
+             "state": "translated",
+             "value": "加入 App"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Добавить приложение"
++          }
+         }
+       }
+     },
+@@ -598,6 +952,12 @@
+             "state": "translated",
+             "value": "移除 App"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Удалить приложение из списка"
++          }
+         }
+       }
+     },
+@@ -608,6 +968,12 @@
+             "state": "translated",
+             "value": "已允許"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешено"
++          }
+         }
+       }
+     },
+@@ -618,6 +984,12 @@
+             "state": "translated",
+             "value": "關閉"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Выкл."
++          }
+         }
+       }
+     },
+@@ -628,6 +1000,12 @@
+             "state": "translated",
+             "value": "未完成"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Частичный"
++          }
+         }
+       }
+     },
+@@ -638,6 +1016,12 @@
+             "state": "translated",
+             "value": "開啟系統設定⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Открыть настройки…"
++          }
+         }
+       }
+     },
+@@ -648,6 +1032,12 @@
+             "state": "translated",
+             "value": "覆蓋系統與 App 防護"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Обход защиты системы и приложений"
++          }
+         }
+       }
+     },
+@@ -658,6 +1048,12 @@
+             "state": "translated",
+             "value": "建議啟用。讓 Disbar 確認選單列圖示已隱藏。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Рекомендуется. Disbar сможет проверить, скрыт ли значок в строке меню."
++          }
+         }
+       }
+     },
+@@ -668,6 +1064,12 @@
+             "state": "translated",
+             "value": "點選 **開啟系統設定⋯**"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Нажмите «**Открыть настройки…**»."
++          }
+         }
+       }
+     },
+@@ -678,6 +1080,12 @@
+             "state": "translated",
+             "value": "點選清單下方的 **＋**，選擇 **Disbar**，再點選 **加入**。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Нажмите **+** под списком, выберите **Disbar** и нажмите «**Добавить**»."
++          }
+         }
+       }
+     },
+@@ -688,6 +1096,12 @@
+             "state": "translated",
+             "value": "逐一點選各項目旁的 **好**，再點選 **允許覆蓋系統與 App 防護**。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Нажмите **ОК** рядом с каждым пунктом, затем «**Разрешить обход защиты системы и приложений**»."
++          }
+         }
+       }
+     },
+@@ -698,6 +1112,12 @@
+             "state": "translated",
+             "value": "如系統要求，請輸入密碼。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "При необходимости введите пароль."
++          }
+         }
+       }
+     },
+@@ -708,6 +1128,12 @@
+             "state": "translated",
+             "value": "Disbar 不會變更這些檔案中的其他內容，也不會變更其他系統設定；資料不會離開 Mac。可在「系統設定 › 隱私權與安全性」撤銷存取權限。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Другие настройки не изменятся. Данные не покидают Mac. Отозвать доступ можно в разделе «Системные настройки» › «Конфиденциальность и безопасность»."
++          }
+         }
+       }
+     },
+@@ -718,6 +1144,12 @@
+             "state": "translated",
+             "value": "點選下方的 **開啟「完全取用磁碟」設定⋯**，再選擇 **「完全取用磁碟」**。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Нажмите ниже «**Открыть настройки полного доступа к диску…**», затем «**Полный доступ к диску**»."
++          }
+         }
+       }
+     },
+@@ -728,6 +1160,12 @@
+             "state": "translated",
+             "value": "點選 **＋**，選擇 **Disbar**，再點選 **加入**。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Нажмите **+**, выберите **Disbar** и нажмите «**Добавить**»."
++          }
+         }
+       }
+     },
+@@ -738,6 +1176,12 @@
+             "state": "translated",
+             "value": "點選 **略過系統保護**，逐一點選各項目旁的 **好**，再開啟 **「完全取用磁碟」**。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Нажмите «**Обойти системные механизмы защиты**», затем **ОК** рядом с каждым пунктом и «**Включить полный доступ к диску**»."
++          }
+         }
+       }
+     },
+@@ -748,6 +1192,12 @@
+             "state": "translated",
+             "value": "輸入密碼，再點選 **修改設定**。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Введите пароль и нажмите «**Изменить настройки**»."
++          }
+         }
+       }
+     },
+@@ -758,6 +1208,12 @@
+             "state": "translated",
+             "value": "無法選取檔案？改用「完全取用磁碟」"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удаётся выбрать файл? Используйте полный доступ к диску"
++          }
+         }
+       }
+     },
+@@ -768,6 +1224,12 @@
+             "state": "translated",
+             "value": "開啟「完全取用磁碟」設定⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Открыть настройки полного доступа к диску…"
++          }
+         }
+       }
+     },
+@@ -778,6 +1240,12 @@
+             "state": "translated",
+             "value": "設定⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Настройки…"
++          }
+         }
+       }
+     },
+@@ -788,6 +1256,12 @@
+             "state": "translated",
+             "value": "權限⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешения…"
++          }
+         }
+       }
+     },
+@@ -798,6 +1272,12 @@
+             "state": "translated",
+             "value": "關於 Disbar"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "О программе Disbar"
++          }
+         }
+       }
+     },
+@@ -808,6 +1288,12 @@
+             "state": "translated",
+             "value": "解除安裝 Disbar⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Удалить Disbar…"
++          }
+         }
+       }
+     },
+@@ -818,6 +1304,12 @@
+             "state": "translated",
+             "value": "隱藏 Disbar"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Скрыть Disbar"
++          }
+         }
+       }
+     },
+@@ -828,6 +1320,12 @@
+             "state": "translated",
+             "value": "結束 Disbar"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Завершить Disbar"
++          }
+         }
+       }
+     },
+@@ -838,6 +1336,12 @@
+             "state": "translated",
+             "value": "視窗"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Окно"
++          }
+         }
+       }
+     },
+@@ -848,6 +1352,12 @@
+             "state": "translated",
+             "value": "關閉"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Закрыть"
++          }
+         }
+       }
+     },
+@@ -858,6 +1368,12 @@
+             "state": "translated",
+             "value": "最小化"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Свернуть"
++          }
+         }
+       }
+     },
+@@ -868,6 +1384,12 @@
+             "state": "translated",
+             "value": "輔助說明"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Справка"
++          }
+         }
+       }
+     },
+@@ -878,6 +1400,12 @@
+             "state": "translated",
+             "value": "Disbar 說明"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Справка Disbar"
++          }
+         }
+       }
+     },
+@@ -888,6 +1416,12 @@
+             "state": "translated",
+             "value": "版本資訊"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Что нового"
++          }
+         }
+       }
+     },
+@@ -898,6 +1432,12 @@
+             "state": "translated",
+             "value": "回報問題⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Сообщить о проблеме…"
++          }
+         }
+       }
+     },
+@@ -908,6 +1448,12 @@
+             "state": "translated",
+             "value": "目前尚未支援 macOS %lld.%lld"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "macOS %lld.%lld пока не поддерживается"
++          }
+         }
+       }
+     },
+@@ -918,6 +1464,12 @@
+             "state": "translated",
+             "value": "Disbar 暫時無法在此版本隱藏選單列圖示。更新即將推出。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "В этой версии macOS Disbar пока не может скрыть значок в строке меню. Готовится обновление."
++          }
+         }
+       }
+     },
+@@ -928,6 +1480,12 @@
+             "state": "translated",
+             "value": "Disbar 已失去設定檔案的存取權限，因此圖示可能再次出現。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar потерял доступ к файлам настроек. Значок может появиться снова."
++          }
+         }
+       }
+     },
+@@ -938,6 +1496,12 @@
+             "state": "translated",
+             "value": "無法隱藏即時動態"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удаётся скрыть Эфир активности"
++          }
+         }
+       }
+     },
+@@ -948,6 +1512,12 @@
+             "state": "translated",
+             "value": "請允許存取即時動態設定，Disbar 才能儲存此變更。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Чтобы Disbar мог сохранить изменения, разрешите доступ к настройкам Эфира активности."
++          }
+         }
+       }
+     },
+@@ -958,6 +1528,12 @@
+             "state": "translated",
+             "value": "無法隱藏選單列圖示"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удаётся скрыть значок в строке меню"
++          }
+         }
+       }
+     },
+@@ -968,6 +1544,12 @@
+             "state": "translated",
+             "value": "請允許存取選單列設定，Disbar 才能變更此項目。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешите Disbar доступ к настройкам строки меню, чтобы их можно было изменить."
++          }
+         }
+       }
+     },
+@@ -978,6 +1560,12 @@
+             "state": "translated",
+             "value": "請允許存取兩個設定檔案，才能變更顯示方式。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Чтобы выбрать индикатор, разрешите доступ к обоим файлам настроек."
++          }
+         }
+       }
+     },
+@@ -988,6 +1576,12 @@
+             "state": "translated",
+             "value": "請允許「覆蓋系統與 App 防護」權限，讓 Disbar 直接檢查選單列。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешите Disbar обход защиты, чтобы он мог проверить строку меню."
++          }
+         }
+       }
+     },
+@@ -998,6 +1592,12 @@
+             "state": "translated",
+             "value": "選單列圖示仍然顯示。Disbar 暫時無法移除圖示，會每隔幾分鐘重試。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Значок по-прежнему виден в строке меню. Disbar будет повторять попытки скрыть его каждые несколько минут."
++          }
+         }
+       }
+     },
+@@ -1008,6 +1608,12 @@
+             "state": "translated",
+             "value": "「登入時開啟」需要核准"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешите запуск при входе"
++          }
+         }
+       }
+     },
+@@ -1018,6 +1624,12 @@
+             "state": "translated",
+             "value": "請在「登入項目」中允許 Disbar，讓它在重新啟動後繼續運作。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Чтобы Disbar работал после перезагрузки, включите его в разделе «Объекты входа»."
++          }
+         }
+       }
+     },
+@@ -1028,6 +1640,12 @@
+             "state": "translated",
+             "value": "Disbar 會自動隱藏選單列圖示，但未啟用保護覆寫時，無法確認圖示是否已消失。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar автоматически скрывает значок в строке меню. Чтобы проверить, исчез ли он, нужно разрешение на обход защиты."
++          }
+         }
+       }
+     },
+@@ -1038,6 +1656,12 @@
+             "state": "translated",
+             "value": "允許覆蓋系統與 App 防護⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешить обход защиты…"
++          }
+         }
+       }
+     },
+@@ -1048,6 +1672,12 @@
+             "state": "translated",
+             "value": "即時動態與選單列圖示皆已隱藏。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Эфир активности и значок в строке меню скрыты."
++          }
+         }
+       }
+     },
+@@ -1058,6 +1688,12 @@
+             "state": "translated",
+             "value": "即時動態已隱藏，改為顯示選單列圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Эфир активности скрыт. Вместо него в строке меню виден значок."
++          }
+         }
+       }
+     },
+@@ -1068,6 +1704,12 @@
+             "state": "translated",
+             "value": "受信任的 App 不會顯示指示器；其他 App 會顯示選單列圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Значок в строке меню виден только для недоверенных приложений."
++          }
+         }
+       }
+     },
+@@ -1078,6 +1720,12 @@
+             "state": "translated",
+             "value": "受信任的 App 不會顯示指示器；其他 App 會顯示即時動態。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Эфир активности виден только для недоверенных приложений."
++          }
+         }
+       }
+     },
+@@ -1088,6 +1736,12 @@
+             "state": "translated",
+             "value": "正在背景隱藏選單列圖示⋯"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar скрывает значок в строке меню в фоновом режиме…"
++          }
+         }
+       }
+     },
+@@ -1098,6 +1752,12 @@
+             "state": "translated",
+             "value": "Disbar 尚無法在 macOS %lld.%lld 隱藏選單列圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "В macOS %lld.%lld Disbar пока не может скрыть значок в строке меню."
++          }
+         }
+       }
+     },
+@@ -1108,6 +1768,12 @@
+             "state": "translated",
+             "value": "要解除安裝 Disbar 嗎？"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Удалить Disbar?"
++          }
+         }
+       }
+     },
+@@ -1118,6 +1784,12 @@
+             "state": "translated",
+             "value": "Disbar 將還原 macOS 原本的「覆蓋系統與 App 防護」選單列圖示與即時動態，從「登入項目」移除，並將 App 移至垃圾桶。\n\n之後也可在「系統設定 › 隱私權與安全性」撤銷 Disbar 的檔案存取權限及「覆蓋系統與 App 防護」權限。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "При удалении Disbar восстановит настройки значка обхода защиты в строке меню и Эфира активности, удалит себя из объектов входа и переместится в Корзину.\n\nЗатем в разделе «Системные настройки» › «Конфиденциальность и безопасность» можно отозвать у Disbar доступ к файлам и разрешение «Обход защиты системы и приложений»."
++          }
+         }
+       }
+     },
+@@ -1128,6 +1800,12 @@
+             "state": "translated",
+             "value": "解除安裝"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Удалить"
++          }
+         }
+       }
+     },
+@@ -1138,6 +1816,12 @@
+             "state": "translated",
+             "value": "取消"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Отменить"
++          }
+         }
+       }
+     },
+@@ -1148,6 +1832,12 @@
+             "state": "translated",
+             "value": "無法還原所有設定"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось восстановить все настройки"
++          }
+         }
+       }
+     },
+@@ -1158,6 +1848,12 @@
+             "state": "translated",
+             "value": "請檢查 Disbar 是否能存取設定檔案，重新開啟 Disbar 後再嘗試解除安裝。已保留原有設定。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Проверьте доступ Disbar к файлам настроек, откройте Disbar заново и повторите удаление. Копия исходных настроек сохранена."
++          }
+         }
+       }
+     },
+@@ -1168,6 +1864,12 @@
+             "state": "translated",
+             "value": "設定已還原，但無法將 Disbar 移至垃圾桶"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Настройки восстановлены, но переместить Disbar в Корзину не удалось"
++          }
+         }
+       }
+     },
+@@ -1178,6 +1880,12 @@
+             "state": "translated",
+             "value": "請在 Finder 中將 Disbar 拖移至垃圾桶，以完成解除安裝。\n\n%@"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Чтобы завершить удаление, перетяните Disbar в Корзину в Finder.\n\n%@"
++          }
+         }
+       }
+     },
+@@ -1188,6 +1896,12 @@
+             "state": "translated",
+             "value": "要將 Disbar 移至「應用程式」資料夾嗎？"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Переместить Disbar в папку «Программы»?"
++          }
+         }
+       }
+     },
+@@ -1198,6 +1912,12 @@
+             "state": "translated",
+             "value": "只有從「應用程式」資料夾執行 Disbar，macOS 才能保留其權限及「登入時開啟」設定。Disbar 將自行移動並重新開啟。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Чтобы сохранить разрешения и запускаться при входе, Disbar должен находиться в папке «Программы». Disbar переместится туда и откроется снова."
++          }
+         }
+       }
+     },
+@@ -1208,6 +1928,12 @@
+             "state": "translated",
+             "value": "移至「應用程式」"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Переместить в «Программы»"
++          }
+         }
+       }
+     },
+@@ -1218,6 +1944,12 @@
+             "state": "translated",
+             "value": "結束"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Завершить"
++          }
+         }
+       }
+     },
+@@ -1228,6 +1960,12 @@
+             "state": "translated",
+             "value": "無法移動 Disbar"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось переместить Disbar"
++          }
+         }
+       }
+     },
+@@ -1238,6 +1976,12 @@
+             "state": "translated",
+             "value": "請在 Finder 中將 Disbar 拖入「應用程式」資料夾，再從該處開啟。\n\n%@"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "В Finder перетяните Disbar в папку «Программы» и откройте его оттуда.\n\n%@"
++          }
+         }
+       }
+     },
+@@ -1248,6 +1992,12 @@
+             "state": "translated",
+             "value": "允許"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешить"
++          }
+         }
+       }
+     },
+@@ -1258,6 +2008,12 @@
+             "state": "translated",
+             "value": "允許存取選單列設定"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Доступ к настройкам строки меню"
++          }
+         }
+       }
+     },
+@@ -1268,6 +2024,12 @@
+             "state": "translated",
+             "value": "點選「允許」以選取此「Preferences」資料夾。Disbar 只會變更控制中心的選單列清單。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Нажмите «Разрешить», чтобы выбрать папку «Preferences». Disbar изменит только список значков строки меню в Пункте управления."
++          }
+         }
+       }
+     },
+@@ -1278,6 +2040,12 @@
+             "state": "translated",
+             "value": "允許存取即時動態設定"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Доступ к настройкам Эфира активности"
++          }
+         }
+       }
+     },
+@@ -1288,6 +2056,12 @@
+             "state": "translated",
+             "value": "選取「com.apple.universalaccess.plist」，再點選「允許」。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Выберите файл «com.apple.universalaccess.plist» и нажмите «Разрешить»."
++          }
+         }
+       }
+     },
+@@ -1298,6 +2072,12 @@
+             "state": "translated",
+             "value": "選擇要信任的 App。受信任的 App 不會顯示指示器。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Выберите приложение, которому доверяете. Для доверенных приложений индикатор скрыт."
++          }
+         }
+       }
+     },
+@@ -1308,6 +2088,12 @@
+             "state": "translated",
+             "value": "加入"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Добавить"
++          }
+         }
+       }
+     },
+@@ -1318,6 +2104,12 @@
+             "state": "translated",
+             "value": "正在隱藏選單列圖示⋯ macOS 目前仍顯示該圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar скрывает значок в строке меню… Пока он ещё виден."
++          }
+         }
+       }
+     },
+@@ -1328,6 +2120,12 @@
+             "state": "translated",
+             "value": "Disbar 已嘗試移除選單列圖示，但 macOS 始終未回報圖示已消失。請允許覆蓋系統與 App 防護，讓 Disbar 能直接檢查選單列。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar попытался скрыть значок, но macOS не подтвердила, что он исчез. Разрешите обход защиты, чтобы Disbar мог проверить строку меню."
++          }
+         }
+       }
+     },
+@@ -1338,6 +2136,12 @@
+             "state": "translated",
+             "value": "%@ 尚未受信任，但目前不會顯示任何指示器。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "«%@» не входит в число доверенных приложений, но индикатор скрыт."
++          }
+         }
+       }
+     },
+@@ -1348,6 +2152,12 @@
+             "state": "translated",
+             "value": "%@ 尚未受信任，因此目前顯示選單列圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "«%@» не входит в число доверенных приложений, поэтому в строке меню виден значок."
++          }
+         }
+       }
+     },
+@@ -1358,6 +2168,12 @@
+             "state": "translated",
+             "value": "%@ 尚未受信任，因此目前顯示即時動態。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "«%@» не входит в число доверенных приложений, поэтому виден Эфир активности."
++          }
+         }
+       }
+     },
+@@ -1413,6 +2229,46 @@
+               }
+             }
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "«%@» и ещё %#@more@ не входят в число доверенных, но индикатор скрыт."
++          },
++          "substitutions": {
++            "more": {
++              "argNum": 2,
++              "formatSpecifier": "lld",
++              "variations": {
++                "plural": {
++                  "one": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложение"
++                    }
++                  },
++                  "few": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложения"
++                    }
++                  },
++                  "many": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложений"
++                    }
++                  },
++                  "other": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложения"
++                    }
++                  }
++                }
++              }
++            }
++          }
+         }
+       }
+     },
+@@ -1468,6 +2324,46 @@
+               }
+             }
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "«%@» и ещё %#@more@ не входят в число доверенных, поэтому в строке меню виден значок."
++          },
++          "substitutions": {
++            "more": {
++              "argNum": 2,
++              "formatSpecifier": "lld",
++              "variations": {
++                "plural": {
++                  "one": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложение"
++                    }
++                  },
++                  "few": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложения"
++                    }
++                  },
++                  "many": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложений"
++                    }
++                  },
++                  "other": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложения"
++                    }
++                  }
++                }
++              }
++            }
++          }
+         }
+       }
+     },
+@@ -1523,6 +2419,46 @@
+               }
+             }
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "«%@» и ещё %#@more@ не входят в число доверенных, поэтому виден Эфир активности."
++          },
++          "substitutions": {
++            "more": {
++              "argNum": 2,
++              "formatSpecifier": "lld",
++              "variations": {
++                "plural": {
++                  "one": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложение"
++                    }
++                  },
++                  "few": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложения"
++                    }
++                  },
++                  "many": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложений"
++                    }
++                  },
++                  "other": {
++                    "stringUnit": {
++                      "state": "translated",
++                      "value": "%arg приложения"
++                    }
++                  }
++                }
++              }
++            }
++          }
+         }
+       }
+     },
+@@ -1533,6 +2469,12 @@
+             "state": "translated",
+             "value": "關閉：Disbar 尚未偵測過的 App 不會顯示指示器。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Если выключить, для новых приложений индикатор будет скрыт."
++          }
+         }
+       }
+     },
+@@ -1543,6 +2485,12 @@
+             "state": "translated",
+             "value": "關閉：Disbar 尚未偵測過的 App 會顯示選單列圖示。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Если выключить, для новых приложений появится значок в строке меню."
++          }
+         }
+       }
+     },
+@@ -1553,6 +2501,12 @@
+             "state": "translated",
+             "value": "關閉：Disbar 尚未偵測過的 App 會顯示即時動態。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Если выключить, для новых приложений появится Эфир активности."
++          }
+         }
+       }
+     },
+@@ -1563,6 +2517,12 @@
+             "state": "translated",
+             "value": "目前正在使用保護覆寫 · 顯示即時動態"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Сейчас использует обход защиты · Виден Эфир активности"
++          }
+         }
+       }
+     },
+@@ -1573,6 +2533,12 @@
+             "state": "translated",
+             "value": "目前正在使用保護覆寫 · 顯示選單列圖示"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Сейчас использует обход защиты · Виден значок в строке меню"
++          }
+         }
+       }
+     },
+@@ -1583,6 +2549,12 @@
+             "state": "translated",
+             "value": "無法移動 Disbar"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось переместить Disbar"
++          }
+         }
+       }
+     },
+@@ -1593,6 +2565,12 @@
+             "state": "translated",
+             "value": "macOS 會為每個 App 顯示即時動態。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "macOS показывает Эфир активности для всех приложений."
++          }
+         }
+       }
+     },
+@@ -1603,6 +2581,12 @@
+             "state": "translated",
+             "value": "控制中心的「Preferences」資料夾，裡面記錄了選單列圖示清單。Disbar 會在該處將圖示標記為隱藏。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar помечает значок как скрытый в списке Пункта управления (папка «Preferences»)."
++          }
+         }
+       }
+     },
+@@ -1613,6 +2597,12 @@
+             "state": "translated",
+             "value": "com.apple.universalaccess.plist，macOS 用來記錄已隱藏即時動態的 App 清單。Disbar 會將 App 加入其中。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Disbar вносит приложения со скрытым Эфиром активности в файл com.apple.universalaccess.plist."
++          }
+         }
+       }
+     },
+@@ -1623,6 +2613,12 @@
+             "state": "translated",
+             "value": "保護覆寫選單列圖示"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Значок обхода защиты в строке меню"
++          }
+         }
+       }
+     },
+@@ -1633,6 +2629,12 @@
+             "state": "translated",
+             "value": "%lld."
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "%lld."
++          }
+         }
+       }
+     },
+@@ -1643,6 +2645,102 @@
+             "state": "translated",
+             "value": "Disbar 會透過修改 macOS 的兩個設定檔案，隱藏即時動態與選單列圖示。請點選各項旁邊的「允許⋯」，再於開啟的視窗中點選「允許」。Disbar 會自動選取正確的檔案。"
+           }
++        },
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Чтобы скрыть оба индикатора, Disbar меняет два файла настроек macOS. Нажмите «Разрешить…» рядом с каждым, затем «Разрешить» в новом окне. Disbar сам выберет файл."
++          }
++        }
++      }
++    },
++    "macOS shows a Live Activity and a menu bar icon whenever an app uses System & App Protection Override. Disbar keeps them out of your way.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Когда приложение использует разрешение «Обход защиты системы и приложений», macOS показывает Эфир активности и значок в строке меню. Disbar позволяет скрыть их."
++          }
++        }
++      }
++    },
++    "Could not restore menu bar settings. Check Disbar’s access to its settings files.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось восстановить настройки строки меню. Проверьте доступ Disbar к файлам настроек."
++          }
++        }
++      }
++    },
++    "Allow access to the menu bar settings so Disbar can update them.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Разрешите Disbar доступ к настройкам строки меню, чтобы он мог их обновить."
++          }
++        }
++      }
++    },
++    "Could not read Control Center preferences. Check Disbar’s access to its settings files.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось прочитать настройки Пункта управления. Проверьте доступ Disbar к файлам настроек."
++          }
++        }
++      }
++    },
++    "Could not parse trackedApplications.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось прочитать список приложений (trackedApplications)."
++          }
++        }
++      }
++    },
++    "Could not read AXVisualSupportAgent preferences.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось прочитать настройки AXVisualSupportAgent."
++          }
++        }
++      }
++    },
++    "Unknown menu visibility value.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Неизвестное значение параметра видимости значка в строке меню."
++          }
++        }
++      }
++    },
++    "Could not write AXVisualSupportAgent preferences.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось сохранить настройки AXVisualSupportAgent."
++          }
++        }
++      }
++    },
++    "Could not update trackedApplications.": {
++      "localizations": {
++        "ru": {
++          "stringUnit": {
++            "state": "translated",
++            "value": "Не удалось обновить список приложений (trackedApplications)."
++          }
+         }
+       }
+     }
+diff --git a/Sources/MainWindow/AddRemoveBarButton.swift b/Sources/MainWindow/AddRemoveBarButton.swift
+index 338d67d..9af7800 100644
+--- a/Sources/MainWindow/AddRemoveBarButton.swift
++++ b/Sources/MainWindow/AddRemoveBarButton.swift
+@@ -2,7 +2,7 @@ import SwiftUI
+ 
+ /// One icon-only button in an `AddRemoveBar`.
+ struct AddRemoveBarButton: View {
+-    let title: String
++    let title: LocalizedStringKey
+     let systemImage: String
+     let action: () -> Void
+ 
+diff --git a/Sources/MenuBarIcon/ControlCenterAllowlist.swift b/Sources/MenuBarIcon/ControlCenterAllowlist.swift
+index 77770e3..b2e1f49 100644
+--- a/Sources/MenuBarIcon/ControlCenterAllowlist.swift
++++ b/Sources/MenuBarIcon/ControlCenterAllowlist.swift
+@@ -26,27 +26,34 @@ nonisolated enum ControlCenterAllowlist {
+         do {
+             entries = try readTrackedArray(domainPath: domainPath)
+         } catch MenuReadError.unavailable {
+-            return .failed("Could not read Control Center preferences. Check Disbar’s access to its settings files.")
++            return .failed(String(localized: "Could not read Control Center preferences. Check Disbar’s access to its settings files.",
++                                  comment: "Menu bar error in the main window"))
+         } catch {
+-            return .unsupported("Could not parse trackedApplications.")
++            return .unsupported(String(localized: "Could not parse trackedApplications.",
++                                       comment: "Menu bar error in the main window"))
+         }
+ 
+         var didChange = false
+         for scope in VisibilityScope.allCases {
+             let host = scope.host
+             guard CFPreferencesSynchronize(targetBundleID as CFString, kCFPreferencesCurrentUser, host) else {
+-                return .failed("Could not read AXVisualSupportAgent preferences.")
++                return .failed(String(localized: "Could not read AXVisualSupportAgent preferences.",
++                                      comment: "Menu bar error in the main window"))
+             }
+             let raw = CFPreferencesCopyValue(statusItemKey as CFString, targetBundleID as CFString,
+                                              kCFPreferencesCurrentUser, host)
+-            guard raw == nil || raw is Bool else { return .unsupported("Unknown menu visibility value.") }
++            guard raw == nil || raw is Bool else {
++                return .unsupported(String(localized: "Unknown menu visibility value.",
++                                           comment: "Menu bar error in the main window"))
++            }
+             if raw as? Bool == false { continue }
+             let defaults = UserDefaults.standard
+             if defaults.object(forKey: scope.backup) == nil {
+                 defaults.set(raw == nil ? "missing" : "1", forKey: scope.backup)
+             }
+             guard writePreference(false, key: statusItemKey, domain: targetBundleID, host: host) else {
+-                return .failed("Could not write AXVisualSupportAgent preferences.")
++                return .failed(String(localized: "Could not write AXVisualSupportAgent preferences.",
++                                      comment: "Menu bar error in the main window"))
+             }
+             didChange = true
+         }
+@@ -56,7 +63,8 @@ nonisolated enum ControlCenterAllowlist {
+             return didChange ? .applied : .alreadyApplied
+         }
+         guard updateTrackedEntry(entries, domain: domainPath, target: targetBundleID, allowed: false) else {
+-            return .failed("Could not update trackedApplications.")
++            return .failed(String(localized: "Could not update trackedApplications.",
++                                  comment: "Menu bar error in the main window"))
+         }
+         return .applied
+     }
+diff --git a/Sources/MenuBarIcon/ControlCenterMenuBarHider.swift b/Sources/MenuBarIcon/ControlCenterMenuBarHider.swift
+index fdb3064..9a49f52 100644
+--- a/Sources/MenuBarIcon/ControlCenterMenuBarHider.swift
++++ b/Sources/MenuBarIcon/ControlCenterMenuBarHider.swift
+@@ -206,7 +206,10 @@ final class ControlCenterMenuBarHider {
+     /// if the icon doesn't come back by itself. Keeps Live Activity watchers running if they're active.
+     func disableAndRestore(then completion: @escaping @MainActor () -> Void = {}) {
+         restorePreferences(restartMenuBar: false, stopAllWatchers: false) { [weak self] ok in
+-            if !ok { self?.statusError = "Could not restore menu bar settings. Check Disbar’s access to its settings files." }
++            if !ok {
++                self?.statusError = String(localized: "Could not restore menu bar settings. Check Disbar’s access to its settings files.",
++                                           comment: "Menu bar error in the main window")
++            }
+             completion()
+         }
+     }
+@@ -370,7 +373,8 @@ final class ControlCenterMenuBarHider {
+ 
+         guard hasFullDiskAccess else {
+             isApplied = false
+-            statusError = "Allow access to the menu bar settings so Disbar can update them."
++            statusError = String(localized: "Allow access to the menu bar settings so Disbar can update them.",
++                                 comment: "Menu bar error in the main window")
+             return
+         }
+         guard !isApplying, forceRestart || !isFlipping else { return }
+diff --git a/Tests/RussianLocalization.swift b/Tests/RussianLocalization.swift
+new file mode 100644
+index 0000000..7532ecb
+--- /dev/null
++++ b/Tests/RussianLocalization.swift
+@@ -0,0 +1,39 @@
++// Run from the repository root after ./build.sh with swift Tests/RussianLocalization.swift.
++import Foundation
++
++let locale = Locale(identifier: "ru")
++guard let ru = Bundle(path: "build/Disbar.app/Contents/Resources/ru.lproj") else {
++    fatalError("Build Disbar with Russian resources first.")
++}
++
++let data = try Data(contentsOf: URL(fileURLWithPath: "Localizable.xcstrings"))
++let catalog = try JSONSerialization.jsonObject(with: data) as! [String: Any]
++let strings = catalog["strings"] as! [String: [String: Any]]
++for (key, entry) in strings {
++    let languages = entry["localizations"] as? [String: [String: Any]]
++    guard let translation = languages?["ru"], let unit = translation["stringUnit"] as? [String: String],
++          unit["state"] == "translated", let value = unit["value"], !value.isEmpty else {
++        fatalError("Missing Russian translation for \(key)")
++    }
++    if translation["substitutions"] == nil {
++        let compiled = ru.localizedString(forKey: key, value: "MISSING", table: nil)
++        precondition(compiled == value, "Incorrect bundle value for \(key)")
++    }
++}
++print("PASS: \(strings.count) Russian catalog entries and compiled strings")
++
++// Use the same interpolation as MainStatusHeader. The count excludes the named app.
++let name = "Finder"
++for (count, noun) in [(1, "приложение"), (2, "приложения"), (5, "приложений"),
++                      (11, "приложений"), (12, "приложений"), (14, "приложений"),
++                      (21, "приложение"), (22, "приложения"), (25, "приложений")] {
++    let messages = [
++        String(localized: "\(name) and \(count) more aren't trusted, but no indicator is shown.", bundle: ru, locale: locale),
++        String(localized: "\(name) and \(count) more aren't trusted, so the menu bar icon is showing.", bundle: ru, locale: locale),
++        String(localized: "\(name) and \(count) more aren't trusted, so the Live Activity is showing.", bundle: ru, locale: locale)
++    ]
++    for message in messages {
++        precondition(message.contains(name) && message.contains("\(count) \(noun) "), message)
++    }
++}
++print("PASS: Russian plural forms for all three indicator choices")

@@ -1,0 +1,1711 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "General": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные"
+          }
+        }
+      }
+    },
+    "Open at login": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открывать при входе"
+          }
+        }
+      }
+    },
+    "Allow Disbar in Login Items.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включите Disbar в разделе «Объекты входа»."
+          }
+        }
+      }
+    },
+    "Settings file access": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступ к файлам настроек"
+          }
+        }
+      }
+    },
+    "Protection Override": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обход защиты системы и приложений"
+          }
+        }
+      }
+    },
+    "Protection Override Indicator": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикатор обхода защиты"
+          }
+        }
+      }
+    },
+    "Show it for": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для каких приложений"
+          }
+        }
+      }
+    },
+    "Trusted apps, listed below, never show it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для доверенных приложений из списка ниже индикатор скрыт."
+          }
+        }
+      }
+    },
+    "Not supported on this version of macOS.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В этой версии macOS функция недоступна."
+          }
+        }
+      }
+    },
+    "Allow access to Disbar's settings files to change this.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы изменить этот параметр, разрешите Disbar доступ к файлам настроек."
+          }
+        }
+      }
+    },
+    "The menu bar icon is what macOS shows when a Live Activity is hidden.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Когда Эфир активности скрыт, macOS показывает значок в строке меню."
+          }
+        }
+      }
+    },
+    "Trusted Apps": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доверенные приложения"
+          }
+        }
+      }
+    },
+    "Turn an app on to trust it. Trusted apps never show an indicator.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включите переключатель рядом с приложением, которому доверяете. Для него индикатор будет скрыт."
+          }
+        }
+      }
+    },
+    "Trust new apps automatically": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автоматически доверять новым приложениям"
+          }
+        }
+      }
+    },
+    "Remove from List": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить из списка"
+          }
+        }
+      }
+    },
+    "Using Protection Override now": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сейчас использует обход защиты"
+          }
+        }
+      }
+    },
+    "Last used %@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последний раз — %@"
+          }
+        }
+      }
+    },
+    "Menu Bar Icon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок в строке меню"
+          }
+        }
+      }
+    },
+    "Live Activity": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эфир активности"
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ничего"
+          }
+        }
+      }
+    },
+    "All Apps": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все приложения"
+          }
+        }
+      }
+    },
+    "Untrusted Apps": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Только недоверенные"
+          }
+        }
+      }
+    },
+    "Welcome to Disbar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добро пожаловать в Disbar"
+          }
+        }
+      }
+    },
+    "Choose what you see": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите, что показывать"
+          }
+        }
+      }
+    },
+    "Nothing, the menu bar icon, or the Live Activity when an app takes control.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Когда приложение управляет Mac, оставьте значок в строке меню или Эфир активности либо скройте оба индикатора."
+          }
+        }
+      }
+    },
+    "Trust the apps you use": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Укажите доверенные приложения"
+          }
+        }
+      }
+    },
+    "Only apps you haven't trusted show an indicator. Your choice stays after restarts.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индикатор появится только для остальных приложений. Ваш выбор сохранится после перезагрузки."
+          }
+        }
+      }
+    },
+    "Keep your Mac protected": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Защита Mac остаётся включённой"
+          }
+        }
+      }
+    },
+    "Nothing is disabled. Turn Disbar off and everything comes back.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar скрывает только индикаторы. Если выключить Disbar, они появятся снова."
+          }
+        }
+      }
+    },
+    "Allow Access": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите доступ"
+          }
+        }
+      }
+    },
+    "Menu bar settings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки строки меню"
+          }
+        }
+      }
+    },
+    "Live Activity settings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки Эфира активности"
+          }
+        }
+      }
+    },
+    "Allow…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить…"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назад"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Продолжить"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        }
+      }
+    },
+    "Closing this window keeps Disbar running in the background.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "После закрытия окна Disbar продолжит работать в фоновом режиме."
+          }
+        }
+      }
+    },
+    "Closing this window quits Disbar.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "При закрытии окна Disbar завершит работу."
+          }
+        }
+      }
+    },
+    "Disbar enabled": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar включён"
+          }
+        }
+      }
+    },
+    "Disbar disabled": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar выключен"
+          }
+        }
+      }
+    },
+    "Disbar needs attention": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Требуется внимание"
+          }
+        }
+      }
+    },
+    "Disbar needs access": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приложению Disbar нужен доступ"
+          }
+        }
+      }
+    },
+    "Check for Updates…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверить наличие обновлений…"
+          }
+        }
+      }
+    },
+    "Allow Access…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить доступ…"
+          }
+        }
+      }
+    },
+    "Try Again": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторить"
+          }
+        }
+      }
+    },
+    "Open Login Items…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть «Объекты входа»…"
+          }
+        }
+      }
+    },
+    "Applying your change…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применение изменений…"
+          }
+        }
+      }
+    },
+    "Show it for:": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для каких приложений"
+          }
+        }
+      }
+    },
+    "Choose What You See": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите, что показывать"
+          }
+        }
+      }
+    },
+    "You can change this any time from the Disbar window.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки можно в любой момент изменить в окне Disbar."
+          }
+        }
+      }
+    },
+    "Keeps your choice in place after you restart.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбранные настройки будут действовать и после перезагрузки."
+          }
+        }
+      }
+    },
+    "Apps you trust stay quiet.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для доверенных индикатор скрыт."
+          }
+        }
+      }
+    },
+    "Nothing appears when an app uses Protection Override. Recommended.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "При обходе защиты оба индикатора скрыты. Рекомендуется."
+          }
+        }
+      }
+    },
+    "Apps show up in the Disbar window once they use Protection Override. Turn them on there to trust them.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Когда приложение впервые воспользуется обходом защиты, оно появится в окне Disbar. Включите переключатель рядом с ним, чтобы добавить его в доверенные."
+          }
+        }
+      }
+    },
+    "Live Activities stay hidden, and the menu bar icon appears for every app.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эфир активности скрыт. Для всех приложений виден значок в строке меню."
+          }
+        }
+      }
+    },
+    "Disbar leaves the Live Activity as macOS shows it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS показывает Эфир активности как обычно."
+          }
+        }
+      }
+    },
+    "Step %lld of 3": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шаг %lld из 3"
+          }
+        }
+      }
+    },
+    "Waiting for access…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ожидание доступа…"
+          }
+        }
+      }
+    },
+    "Add App": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить приложение"
+          }
+        }
+      }
+    },
+    "Remove App": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить приложение из списка"
+          }
+        }
+      }
+    },
+    "Allowed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешено"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выкл."
+          }
+        }
+      }
+    },
+    "Incomplete": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Частичный"
+          }
+        }
+      }
+    },
+    "Open Settings…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки…"
+          }
+        }
+      }
+    },
+    "System & App Protection Override": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обход защиты системы и приложений"
+          }
+        }
+      }
+    },
+    "Recommended. Lets Disbar confirm the menu bar icon is gone.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рекомендуется. Disbar сможет проверить, скрыт ли значок в строке меню."
+          }
+        }
+      }
+    },
+    "Click **Open Settings…**": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите «**Открыть настройки…**»."
+          }
+        }
+      }
+    },
+    "Click **+** below the list, choose **Disbar**, then click **Add**.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите **+** под списком, выберите **Disbar** и нажмите «**Добавить**»."
+          }
+        }
+      }
+    },
+    "Click **OK** next to each item, then **Allow System & App Protection Override**.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите **ОК** рядом с каждым пунктом, затем «**Разрешить обход защиты системы и приложений**»."
+          }
+        }
+      }
+    },
+    "Enter your password if asked.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "При необходимости введите пароль."
+          }
+        }
+      }
+    },
+    "Disbar changes nothing else in these files or anywhere else, and nothing leaves your Mac. You can remove access in System Settings › Privacy & Security.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Другие настройки не изменятся. Данные не покидают Mac. Отозвать доступ можно в разделе «Системные настройки» › «Конфиденциальность и безопасность»."
+          }
+        }
+      }
+    },
+    "Click **Open Full Disk Access Settings…** below, then **Full Disk Access**.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите ниже «**Открыть настройки полного доступа к диску…**», затем «**Полный доступ к диску**»."
+          }
+        }
+      }
+    },
+    "Click **+**, choose **Disbar**, then click **Add**.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите **+**, выберите **Disbar** и нажмите «**Добавить**»."
+          }
+        }
+      }
+    },
+    "Click **Bypass System Protections**, then **OK** next to each item and **Turn On Full Disk Access**.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите «**Обойти системные механизмы защиты**», затем **ОК** рядом с каждым пунктом и «**Включить полный доступ к диску**»."
+          }
+        }
+      }
+    },
+    "Enter your password and click **Modify Settings**.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите пароль и нажмите «**Изменить настройки**»."
+          }
+        }
+      }
+    },
+    "Can’t select a file? Use Full Disk Access instead": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удаётся выбрать файл? Используйте полный доступ к диску"
+          }
+        }
+      }
+    },
+    "Open Full Disk Access Settings…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки полного доступа к диску…"
+          }
+        }
+      }
+    },
+    "Settings…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки…"
+          }
+        }
+      }
+    },
+    "Permissions…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешения…"
+          }
+        }
+      }
+    },
+    "About Disbar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "О программе Disbar"
+          }
+        }
+      }
+    },
+    "Uninstall Disbar…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить Disbar…"
+          }
+        }
+      }
+    },
+    "Hide Disbar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скрыть Disbar"
+          }
+        }
+      }
+    },
+    "Quit Disbar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завершить Disbar"
+          }
+        }
+      }
+    },
+    "Window": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Окно"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрыть"
+          }
+        }
+      }
+    },
+    "Minimize": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свернуть"
+          }
+        }
+      }
+    },
+    "Help": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Справка"
+          }
+        }
+      }
+    },
+    "Disbar Help": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Справка Disbar"
+          }
+        }
+      }
+    },
+    "Release Notes": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Что нового"
+          }
+        }
+      }
+    },
+    "Report an Issue…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сообщить о проблеме…"
+          }
+        }
+      }
+    },
+    "macOS %lld.%lld isn't supported yet": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS %lld.%lld пока не поддерживается"
+          }
+        }
+      }
+    },
+    "Disbar can't hide the menu bar icon here. An update is on the way.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В этой версии macOS Disbar пока не может скрыть значок в строке меню. Готовится обновление."
+          }
+        }
+      }
+    },
+    "Disbar lost access to its settings files, so the icon may come back.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar потерял доступ к файлам настроек. Значок может появиться снова."
+          }
+        }
+      }
+    },
+    "The Live Activity can't be hidden": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удаётся скрыть Эфир активности"
+          }
+        }
+      }
+    },
+    "Allow access to the Live Activity settings so Disbar can save this.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы Disbar мог сохранить изменения, разрешите доступ к настройкам Эфира активности."
+          }
+        }
+      }
+    },
+    "The menu bar icon can't be hidden": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удаётся скрыть значок в строке меню"
+          }
+        }
+      }
+    },
+    "Allow access to the menu bar settings so Disbar can change it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите Disbar доступ к настройкам строки меню, чтобы их можно было изменить."
+          }
+        }
+      }
+    },
+    "Allow access to both settings files to change what you see.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы выбрать индикатор, разрешите доступ к обоим файлам настроек."
+          }
+        }
+      }
+    },
+    "Allow Protection Override so Disbar can check the menu bar directly.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите Disbar обход защиты, чтобы он мог проверить строку меню."
+          }
+        }
+      }
+    },
+    "The menu bar icon is still showing. Disbar couldn't remove it and will keep trying every few minutes.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок по-прежнему виден в строке меню. Disbar будет повторять попытки скрыть его каждые несколько минут."
+          }
+        }
+      }
+    },
+    "Open at login needs approval": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите запуск при входе"
+          }
+        }
+      }
+    },
+    "Allow Disbar in Login Items so it keeps working after a restart.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы Disbar работал после перезагрузки, включите его в разделе «Объекты входа»."
+          }
+        }
+      }
+    },
+    "Disbar hides the menu bar icon automatically, but can't confirm it's gone without Protection Override.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar автоматически скрывает значок в строке меню. Чтобы проверить, исчез ли он, нужно разрешение на обход защиты."
+          }
+        }
+      }
+    },
+    "Allow Protection Override…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить обход защиты…"
+          }
+        }
+      }
+    },
+    "Live Activities and the menu bar icon are hidden.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эфир активности и значок в строке меню скрыты."
+          }
+        }
+      }
+    },
+    "Live Activities are hidden. Apps show the menu bar icon instead.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эфир активности скрыт. Вместо него в строке меню виден значок."
+          }
+        }
+      }
+    },
+    "Trusted apps stay quiet. Other apps show the menu bar icon.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок в строке меню виден только для недоверенных приложений."
+          }
+        }
+      }
+    },
+    "Trusted apps stay quiet. Other apps show the Live Activity.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эфир активности виден только для недоверенных приложений."
+          }
+        }
+      }
+    },
+    "Hiding the menu bar icon in the background…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar скрывает значок в строке меню в фоновом режиме…"
+          }
+        }
+      }
+    },
+    "Disbar can't hide the menu bar icon on macOS %lld.%lld yet.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В macOS %lld.%lld Disbar пока не может скрыть значок в строке меню."
+          }
+        }
+      }
+    },
+    "Uninstall Disbar?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить Disbar?"
+          }
+        }
+      }
+    },
+    "Disbar will put the Protection Override menu bar icon and Live Activities back the way macOS had them, remove itself from Login Items, and move itself to the Trash.\n\nYou can also remove Disbar’s file access and System & App Protection Override in System Settings › Privacy & Security afterwards.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "При удалении Disbar восстановит настройки значка обхода защиты в строке меню и Эфира активности, удалит себя из объектов входа и переместится в Корзину.\n\nЗатем в разделе «Системные настройки» › «Конфиденциальность и безопасность» можно отозвать у Disbar доступ к файлам и разрешение «Обход защиты системы и приложений»."
+          }
+        }
+      }
+    },
+    "Uninstall": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отменить"
+          }
+        }
+      }
+    },
+    "Could not restore all settings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось восстановить все настройки"
+          }
+        }
+      }
+    },
+    "Check Disbar’s access to its settings files, then reopen Disbar and try uninstalling again. Your saved settings have been kept.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверьте доступ Disbar к файлам настроек, откройте Disbar заново и повторите удаление. Копия исходных настроек сохранена."
+          }
+        }
+      }
+    },
+    "Settings were restored, but Disbar couldn’t be moved to the Trash": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки восстановлены, но переместить Disbar в Корзину не удалось"
+          }
+        }
+      }
+    },
+    "Drag Disbar to the Trash in Finder to finish uninstalling.\n\n%@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы завершить удаление, перетяните Disbar в Корзину в Finder.\n\n%@"
+          }
+        }
+      }
+    },
+    "Move Disbar to your Applications folder?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переместить Disbar в папку «Программы»?"
+          }
+        }
+      }
+    },
+    "macOS only lets Disbar keep its permissions and start at login when it runs from Applications. Disbar will move itself and reopen.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы сохранить разрешения и запускаться при входе, Disbar должен находиться в папке «Программы». Disbar переместится туда и откроется снова."
+          }
+        }
+      }
+    },
+    "Move to Applications": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переместить в «Программы»"
+          }
+        }
+      }
+    },
+    "Quit": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завершить"
+          }
+        }
+      }
+    },
+    "Couldn’t move Disbar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось переместить Disbar"
+          }
+        }
+      }
+    },
+    "Please drag Disbar into your Applications folder in Finder, then open it from there.\n\n%@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В Finder перетяните Disbar в папку «Программы» и откройте его оттуда.\n\n%@"
+          }
+        }
+      }
+    },
+    "Allow": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить"
+          }
+        }
+      }
+    },
+    "Allow Access to Menu Bar Settings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступ к настройкам строки меню"
+          }
+        }
+      }
+    },
+    "Click Allow to choose this “Preferences” folder. Disbar changes only Control Center’s menu bar list.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите «Разрешить», чтобы выбрать папку «Preferences». Disbar изменит только список значков строки меню в Пункте управления."
+          }
+        }
+      }
+    },
+    "Allow Access to Live Activity Settings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступ к настройкам Эфира активности"
+          }
+        }
+      }
+    },
+    "Select “com.apple.universalaccess.plist”, then click Allow.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите файл «com.apple.universalaccess.plist» и нажмите «Разрешить»."
+          }
+        }
+      }
+    },
+    "Choose an app to trust. Trusted apps never show an indicator.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите приложение, которому доверяете. Для доверенных приложений индикатор скрыт."
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить"
+          }
+        }
+      }
+    },
+    "Hiding the menu bar icon… macOS is showing it right now.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar скрывает значок в строке меню… Пока он ещё виден."
+          }
+        }
+      }
+    },
+    "Disbar tried removing the menu bar icon, but macOS never reported it gone. Allow Protection Override so Disbar can check the menu bar directly.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar попытался скрыть значок, но macOS не подтвердила, что он исчез. Разрешите обход защиты, чтобы Disbar мог проверить строку меню."
+          }
+        }
+      }
+    },
+    "%@ isn't trusted, but no indicator is shown.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» не входит в число доверенных приложений, но индикатор скрыт."
+          }
+        }
+      }
+    },
+    "%@ isn't trusted, so the menu bar icon is showing.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» не входит в число доверенных приложений, поэтому в строке меню виден значок."
+          }
+        }
+      }
+    },
+    "%@ isn't trusted, so the Live Activity is showing.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» не входит в число доверенных приложений, поэтому виден Эфир активности."
+          }
+        }
+      }
+    },
+    "%@ and %lld more aren't trusted, but no indicator is shown.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» и ещё %#@more@ не входят в число доверенных, но индикатор скрыт."
+          },
+          "substitutions": {
+            "more": {
+              "argNum": 2,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложение"
+                    }
+                  },
+                  "few": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложения"
+                    }
+                  },
+                  "many": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложений"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложения"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ and %lld more aren't trusted, so the menu bar icon is showing.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» и ещё %#@more@ не входят в число доверенных, поэтому в строке меню виден значок."
+          },
+          "substitutions": {
+            "more": {
+              "argNum": 2,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложение"
+                    }
+                  },
+                  "few": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложения"
+                    }
+                  },
+                  "many": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложений"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложения"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ and %lld more aren't trusted, so the Live Activity is showing.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» и ещё %#@more@ не входят в число доверенных, поэтому виден Эфир активности."
+          },
+          "substitutions": {
+            "more": {
+              "argNum": 2,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложение"
+                    }
+                  },
+                  "few": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложения"
+                    }
+                  },
+                  "many": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложений"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg приложения"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Off: apps Disbar hasn't seen yet show no indicator.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если выключить, для новых приложений индикатор будет скрыт."
+          }
+        }
+      }
+    },
+    "Off: apps Disbar hasn't seen yet show the menu bar icon.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если выключить, для новых приложений появится значок в строке меню."
+          }
+        }
+      }
+    },
+    "Off: apps Disbar hasn't seen yet show the Live Activity.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если выключить, для новых приложений появится Эфир активности."
+          }
+        }
+      }
+    },
+    "Using Protection Override now · Live Activity showing": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сейчас использует обход защиты · Виден Эфир активности"
+          }
+        }
+      }
+    },
+    "Using Protection Override now · menu bar icon showing": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сейчас использует обход защиты · Виден значок в строке меню"
+          }
+        }
+      }
+    },
+    "Couldn't move Disbar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось переместить Disbar"
+          }
+        }
+      }
+    },
+    "macOS shows the Live Activity for every app.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS показывает Эфир активности для всех приложений."
+          }
+        }
+      }
+    },
+    "Control Center’s “Preferences” folder, which lists the menu bar icons. Disbar marks the icon as hidden there.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar помечает значок как скрытый в списке Пункта управления (папка «Preferences»)."
+          }
+        }
+      }
+    },
+    "com.apple.universalaccess.plist, macOS’s list of apps with a hidden Live Activity. Disbar adds apps to it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disbar вносит приложения со скрытым Эфиром активности в файл com.apple.universalaccess.plist."
+          }
+        }
+      }
+    },
+    "Protection Override menu bar icon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок обхода защиты в строке меню"
+          }
+        }
+      }
+    },
+    "%lld.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld."
+          }
+        }
+      }
+    },
+    "Disbar hides the Live Activity and menu bar icon by changing two macOS settings files. Click Allow… next to each, then click Allow in the window that opens. Disbar picks the right file for you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы скрыть оба индикатора, Disbar меняет два файла настроек macOS. Нажмите «Разрешить…» рядом с каждым, затем «Разрешить» в новом окне. Disbar сам выберет файл."
+          }
+        }
+      }
+    },
+    "macOS shows a Live Activity and a menu bar icon whenever an app uses System & App Protection Override. Disbar keeps them out of your way.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Когда приложение использует разрешение «Обход защиты системы и приложений», macOS показывает Эфир активности и значок в строке меню. Disbar позволяет скрыть их."
+          }
+        }
+      }
+    },
+    "Could not restore menu bar settings. Check Disbar’s access to its settings files.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось восстановить настройки строки меню. Проверьте доступ Disbar к файлам настроек."
+          }
+        }
+      }
+    },
+    "Allow access to the menu bar settings so Disbar can update them.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите Disbar доступ к настройкам строки меню, чтобы он мог их обновить."
+          }
+        }
+      }
+    },
+    "Could not read Control Center preferences. Check Disbar’s access to its settings files.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось прочитать настройки Пункта управления. Проверьте доступ Disbar к файлам настроек."
+          }
+        }
+      }
+    },
+    "Could not parse trackedApplications.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось прочитать список приложений (trackedApplications)."
+          }
+        }
+      }
+    },
+    "Could not read AXVisualSupportAgent preferences.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось прочитать настройки AXVisualSupportAgent."
+          }
+        }
+      }
+    },
+    "Unknown menu visibility value.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неизвестное значение параметра видимости значка в строке меню."
+          }
+        }
+      }
+    },
+    "Could not write AXVisualSupportAgent preferences.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось сохранить настройки AXVisualSupportAgent."
+          }
+        }
+      }
+    },
+    "Could not update trackedApplications.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось обновить список приложений (trackedApplications)."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
